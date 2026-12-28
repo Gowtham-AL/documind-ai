@@ -1,0 +1,5 @@
+streamlit>=1.40
+ollama>=0.4
+pypdf>=5.0
+python-docx>=1.1
+rank-bm25>=0.2.2
